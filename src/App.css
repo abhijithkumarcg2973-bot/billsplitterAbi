@@ -1,0 +1,92 @@
+#root {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1;
+  padding-top: 2rem;
+  padding-bottom: 1.5rem;
+}
+
+.budget-input {
+  width: 8rem;
+}
+
+.activity-row {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.activity-row:last-child {
+  border-bottom: 0;
+}
+
+.activity-avatar,
+.friend-avatar {
+  display: inline-flex;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.friend-list {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.friend-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.settlement-group + .settlement-group {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--bs-border-color);
+}
+
+.settlement-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.settlement-row:last-child {
+  border-bottom: 0;
+}
+
+.settlement-people {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.not-found-page {
+  display: grid;
+  min-height: 65vh;
+  align-items: center;
+}
+
+@media (max-width: 575.98px) {
+  .app-content {
+    padding-top: 1.5rem;
+  }
+
+  .settlement-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
